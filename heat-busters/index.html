@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Heat Busters A/C</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly, hard-working local crew; confident, no fluff
+   IDEA: a freshly striped lawn seen from the curb, like a yard sign come to life
+   PICTURE: layered SVG yard with mower stripes, house, palm, morning sun
+   COLOUR and TYPE: deep turf green field, fresh lime support, sun-yellow accent; Barlow Condensed (truck lettering) + Inter
+   LAYOUT: demo strip, sticky nav, hero (title + call/text + scene), services grid, reviews, area/hours, quote form, footer */
+:root{color-scheme:light dark;--bg:light-dark(#f5f9fc,#0a1520);--ink:light-dark(#0f2233,#e8f1f8);--muted:light-dark(#4b5f70,#a6bccd);--turf:#0d3b66;--turf2:#0a2c4d;--lime:#7fd3ff;--sun:#ff8a3d;--card:light-dark(#ffffff,#10202f);--line:light-dark(#d9e4ee,#22384d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,64px)}h2{font-size:clamp(32px,4vw,44px)}h3{font-size:22px}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.demo{background:var(--sun);color:#2a2100;font-size:13px;text-align:center;padding:7px 12px}
+nav{position:sticky;top:0;z-index:5;background:var(--turf);color:#fff;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:10px max(5vw,16px)}
+.logo{font-family:"Barlow Condensed";font-size:24px;font-weight:700;text-decoration:none}
+.logo span{color:var(--lime)}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
+.links a{text-decoration:none;opacity:.9;padding:10px 0}
+.links a:hover{opacity:1;text-decoration:underline}
+.hero{background:var(--turf);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center}
+.hero p{font-size:18px;color:#d8ead9;max-width:34em}
+.stars{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border-radius:999px;padding:6px 14px;font-size:14px;margin-bottom:16px}
+.stars b{color:var(--sun)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.b1{background:var(--sun);color:#2a2100}.b2{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px var(--lime)}
+.phone{font-size:14px;color:#cfe3d0;margin-top:10px}
+.fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%;border-radius:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:28px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.svc svg{width:40px;height:40px;margin-bottom:10px}
+.svc p{margin:6px 0 0;color:var(--muted);font-size:15px}
+.lead{color:var(--muted);max-width:40em;margin-top:10px}
+.rev{background:var(--turf2);color:#fff}
+.rev .grid{margin-top:24px}
+blockquote{margin:0;background:rgba(255,255,255,.06);border-radius:14px;padding:20px;font-size:16px}
+blockquote footer{margin-top:10px;font-size:13px;color:var(--lime)}
+.big{font-family:"Barlow Condensed";font-size:clamp(48px,7vw,72px);color:var(--sun);line-height:1}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px}
+table{border-collapse:collapse;width:100%;margin-top:14px}
+td{padding:9px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right;white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tags span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:14px;max-width:620px}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
+textarea{min-height:96px;resize:vertical}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.ok{display:none;background:#e6f6dc;color:#173b1f;border-radius:12px;padding:16px}
+.ok.show{display:block}
+footer.site{background:var(--turf);color:#cfe3d0;font-size:14px}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between}
+.sun{transform-origin:520px 70px;animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.06)}}
+@media(prefers-reduced-motion:reduce){.sun{animation:none}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.fig{min-height:260px}}
+@media(max-width:600px){.links{display:none}.hero .cta .btn{flex:1}}
+</style>
+</head>
+<body>
+<div class="demo">Free website preview made for Heat Busters Air Conditioning &amp; Heating. Not live yet.</div>
+<nav><a class="logo" href="#top">Heat <span>Busters</span> A/C &amp; Heating</a>
+<div class="links"><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#area">Service area</a><a href="#quote">Request service</a></div>
+<a class="btn b1" href="tel:+19415188550" style="min-height:40px;padding:0 16px">Call (941) 518-8550</a></nav>
+
+<header class="band hero" id="top"><div class="wrap" style="display:contents">
+<div>
+<div class="stars"><b>★★★★★</b> 4.9 on Google · Serving since 2011</div>
+<h1>AC out? Henry's on the way.</h1>
+<p>Honest air conditioning and heating repair, installs and maintenance for homes and businesses around Parrish. Licensed, local and known for showing up fast when it's hot.</p>
+<div class="cta"><a class="btn b1" href="#quote">Request service</a><a class="btn b2" href="sms:+19415188550">Text us</a></div>
+<div class="phone">Call or text (941) 518-8550</div>
+</div>
+<div class="fig"><svg viewBox="0 0 640 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of an AC condenser beside a Florida home under a hot sun">
+<defs><linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb26b"/><stop offset="1" stop-color="#ffe2c2"/></linearGradient>
+<linearGradient id="unit" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9eef3"/><stop offset="1" stop-color="#c3cdd8"/></linearGradient></defs>
+<rect width="640" height="420" fill="url(#hs)"/>
+<circle class="sun" cx="520" cy="70" r="44" fill="#ff8a3d"/>
+<rect y="300" width="640" height="120" fill="#6aa84f"/><rect y="300" width="640" height="14" fill="#5a9442"/>
+<g><rect x="70" y="150" width="300" height="155" fill="#f4ede0"/><polygon points="52,154 220,80 388,154" fill="#7a8794"/><polygon points="52,154 220,80 220,90 64,158" fill="#5f6b77"/>
+<rect x="190" y="215" width="54" height="90" fill="#0d3b66"/><rect x="100" y="190" width="56" height="44" fill="#cfe9f7" stroke="#fff" stroke-width="5"/><rect x="282" y="190" width="56" height="44" fill="#cfe9f7" stroke="#fff" stroke-width="5"/></g>
+<g transform="translate(410 200)"><ellipse cx="80" cy="112" rx="96" ry="10" fill="#000" opacity=".15"/>
+<rect x="0" y="0" width="160" height="108" rx="10" fill="url(#unit)" stroke="#9aa7b4" stroke-width="3"/>
+<circle cx="80" cy="54" r="40" fill="#24384c"/><circle cx="80" cy="54" r="34" fill="none" stroke="#5c7186" stroke-width="3"/>
+<g fill="#7fd3ff"><path d="M80 54 L80 24 Q96 34 80 54z"/><path d="M80 54 L108 64 Q96 78 80 54z"/><path d="M80 54 L54 70 Q52 50 80 54z"/></g><circle cx="80" cy="54" r="6" fill="#e9eef3"/>
+<path d="M-40 60 H0" stroke="#5f6b77" stroke-width="6"/></g>
+<g stroke="#7fd3ff" stroke-width="4" fill="none" stroke-linecap="round"><path d="M120 120 q10 -10 0 -20 q-10 -10 0 -20"/><path d="M300 120 q10 -10 0 -20 q-10 -10 0 -20"/></g>
+</svg></div>
+</div></header>
+
+<section class="band" id="services"><div class="wrap">
+<h2>Cooling and heating, done right</h2>
+<p class="lead">From a quick diagnosis to a full system replacement, you get straight answers and no upsell.</p>
+<div class="grid" id="svc"></div>
+</div></section>
+
+<section class="band rev" id="reviews"><div class="wrap">
+<div class="two" style="align-items:end"><div><h2>Why customers stick with Heat Busters</h2><p style="color:#cfe3d0;margin:10px 0 0">Excerpts from real customer reviews.</p></div>
+<div style="text-align:right"><div class="big">4.9★</div><div style="color:#cfe3d0">on Google</div></div></div>
+<div class="grid" id="rv"></div>
+</div></section>
+
+<section class="band" id="area"><div class="wrap two">
+<div><h2>Service area</h2><p class="lead">Based in Parrish, serving Manatee, Sarasota, Hillsborough and Pinellas counties.</p>
+<div class="tags" id="towns"></div></div>
+<div><h2>Hours</h2><table><tbody id="hrs"></tbody></table>
+<p class="lead" style="font-size:14px">Emergency? Call anyway. We do our best to fit you in.</p></div>
+</div></section>
+
+<section class="band" id="quote" style="padding-top:0"><div class="wrap">
+<h2>Request service</h2>
+<p class="lead">Tell us what's going on with your system and we'll call you back.</p>
+<form id="f" novalidate style="margin-top:20px">
+<div class="row"><label>Name<input id="n" autocomplete="name" required></label><label>Phone<input id="p" type="tel" autocomplete="tel" required></label></div>
+<label>City or neighborhood<input id="a" autocomplete="street-address" placeholder="e.g. Parrish"></label>
+<label>What do you need?<select id="s"></select></label>
+<label>Anything else?<textarea id="m" placeholder="What the system is doing, age of the unit, best time to reach you…"></textarea></label>
+<button class="btn b1" type="submit">Send my request</button>
+<div class="ok" id="ok" role="status"></div>
+</form>
+</div></section>
+
+<footer class="band site"><div class="wrap">
+<div><b style="color:#fff">Heat Busters Air Conditioning &amp; Heating, LLC</b><br>Parrish, FL · (941) 518-8550</div>
+<div>Website preview</div>
+</div></footer>
+
+<script>{
+const ic={mow:'<path d="M6 26h22v8H6z" fill="#ffc93c"/><path d="M26 26l8-14" stroke="currentColor" stroke-width="3"/><circle cx="10" cy="36" r="3"/><circle cx="24" cy="36" r="3"/>',leaf:'<path d="M8 34C8 16 20 8 34 6c0 16-8 28-26 28z" fill="#9bd36a"/><path d="M8 34L26 16" stroke="#1f5130" stroke-width="2.5"/>',tree:'<circle cx="20" cy="16" r="12" fill="#3d8a3f"/><rect x="18" y="24" width="4" height="12" fill="#8a6a44"/>',rock:'<ellipse cx="14" cy="30" rx="10" ry="6" fill="#b8b2a5"/><ellipse cx="28" cy="31" rx="8" ry="5" fill="#d6d0c3"/><ellipse cx="22" cy="24" rx="7" ry="5" fill="#9c968a"/>',broom:'<path d="M28 4L18 22" stroke="#8a6a44" stroke-width="3"/><path d="M12 20l12 6-6 12-12-6z" fill="#ffc93c"/>',plan:'<rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 20l6 6 12-12" stroke="#4f9a37" stroke-width="3.5" fill="none"/>'};
+const svcs=[["plan","AC repair","Fast diagnosis with the problem explained in plain English before any work starts."],["mow","New system installs","Right-sized replacement systems for homes and businesses."],["leaf","Maintenance check-ups","Routine tune-ups that catch problems before the first hot day."],["tree","Heat pumps & heating","Heat pump repair and installation for cool Florida mornings."],["rock","Pool heat pumps","Service and installs to keep the pool warm into winter."],["broom","Duct cleaning","Cleaner air and better airflow through the whole house."]];
+document.getElementById('svc').innerHTML=svcs.map(s=>`<div class="svc"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor">${ic[s[0]]}</svg><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+const rv=[["Always willing to take the time to explain in detail what the issue is.","Google review"],["We have been with Henry from Heatbusters for 13 years. He has NEVER let us down.","Nextdoor review"],["Honest, reactive, and down to earth.","Google review"]];
+document.getElementById('rv').innerHTML=rv.map(r=>`<blockquote>“${r[0]}”<footer>★★★★★ · ${r[1]}</footer></blockquote>`).join('');
+document.getElementById('towns').innerHTML=["Parrish","Bradenton","Sarasota","Ellenton","Palmetto","Hillsborough County","Pinellas County"].map(t=>`<span>${t}</span>`).join('');
+const hrs=[["Monday – Sunday","8:00 am – 6:00 pm"],["Emergencies","Call and we'll do our best"]];
+document.getElementById('hrs').innerHTML=hrs.map(h=>`<tr><td>${h[0]}</td><td>${h[1]}</td></tr>`).join('');
+document.getElementById('s').innerHTML=["AC not cooling","AC not turning on","Maintenance / tune-up","New system quote","Heat pump or heating","Pool heat pump","Duct cleaning","Something else"].map(o=>`<option>${o}</option>`).join('');
+const f=document.getElementById('f'),ok=document.getElementById('ok');
+f.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('n'),p=document.getElementById('p');
+if(!n.value.trim()||!p.value.trim()){ok.textContent='Please add your name and phone so we can reach you.';ok.classList.add('show');return}
+ok.textContent=`Thanks, ${n.value.trim().split(' ')[0]}! On the live site this request goes straight to Heat Busters' phone and email. (Preview only: nothing was sent.)`;ok.classList.add('show');f.reset()});
+}</script>
+</body>
+</html>

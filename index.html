@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gulf Coast Sites Co.</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain-spoken local pro; confident, honest, no hype
+   IDEA: a Gulf sunset over the water seen through a phone screen showing a finished small-business site
+   PICTURE: layered SVG Gulf horizon with a phone mockup standing in it
+   COLOUR and TYPE: deep gulf teal field, sand support, sunset coral accent; Outfit + Inter
+   LAYOUT: nav, hero, how it works, what's included, pricing, who we help, policies, contact, footer */
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f2,#0b1a1f);--ink:light-dark(#10262d,#e9f1f2);--muted:light-dark(#4d636a,#a7bcc0);--teal:#0f4c5c;--teal2:#0a3742;--sand:#f3e6cf;--coral:#ff6b4a;--card:light-dark(#fff,#12262c);--line:light-dark(#e6ddcc,#24404a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.5vw,56px)}h2{font-size:clamp(30px,4vw,42px)}h3{font-size:21px}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:var(--teal);color:#fff;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:12px max(5vw,16px)}
+.logo{font-family:Outfit;font-weight:700;font-size:22px;text-decoration:none}.logo span{color:var(--coral)}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}.links a{text-decoration:none;padding:10px 0;opacity:.9}.links a:hover{opacity:1;text-decoration:underline}
+.hero{background:var(--teal);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+.hero p{font-size:18px;color:#cfe4e8;max-width:34em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;border:0;font:600 16px Inter,sans-serif;cursor:pointer}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.b1{background:var(--coral);color:#fff}.b2{box-shadow:inset 0 0 0 2px #cfe4e8;color:#fff;background:transparent}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.fig{position:relative;min-height:360px}.fig>svg{position:absolute;inset:0;width:100%;height:100%;border-radius:18px}
+.lead{color:var(--muted);max-width:42em;margin-top:10px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:28px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.step b{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--teal);color:#fff;font-family:Outfit;margin-bottom:12px}
+.step p,.inc p{margin:6px 0 0;color:var(--muted);font-size:15px}
+.inc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px 28px;margin-top:24px}
+.inc div{border-top:2px solid var(--coral);padding-top:12px}
+.price{background:var(--teal2);color:#fff}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:26px}
+.plan{background:rgba(255,255,255,.06);border-radius:16px;padding:24px}
+.amt{font-family:Outfit;font-size:clamp(40px,6vw,54px);color:var(--sand);line-height:1;margin:10px 0 4px;white-space:nowrap}
+.amt small{font-size:18px;color:#cfe4e8}
+.plan ul{padding-left:18px;color:#cfe4e8;margin:12px 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.tags span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px}
+.pol p{color:var(--muted);font-size:15px;margin:8px 0 0}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+input,textarea{font:16px Inter,sans-serif;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
+textarea{min-height:100px;resize:vertical}
+.ok{display:none;background:#e3f3ee;color:#0f3a2c;border-radius:12px;padding:14px}.ok.show{display:block}
+.contact p{margin:6px 0}
+footer{background:var(--teal);color:#cfe4e8;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+.sun{animation:rise 8s ease-in-out infinite alternate}
+@keyframes rise{to{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.sun{animation:none}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px}}
+@media(max-width:600px){.links{display:none}.cta .btn{flex:1}}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#top">Gulf Coast <span>Sites</span> Co.</a>
+<div class="links"><a href="#how">How it works</a><a href="#included">What's included</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+<div>
+<h1>Websites that bring local businesses more calls.</h1>
+<p>We build clean, mobile-friendly websites for service businesses in Parrish, Ellenton, Palmetto and Bradenton. You see a free preview of your new site before you pay anything.</p>
+<div class="cta"><a class="btn b1" href="#contact">Get your free preview</a><a class="btn b2" href="#pricing">See pricing</a></div>
+</div>
+<div class="fig"><svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a phone showing a small business website in front of a Gulf sunset">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a6b"/><stop offset=".55" stop-color="#ffd3a1"/><stop offset="1" stop-color="#ffe9c9"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d7a8c"/><stop offset="1" stop-color="#0a3742"/></linearGradient></defs>
+<rect width="600" height="420" fill="url(#sk)"/>
+<circle class="sun" cx="170" cy="250" r="62" fill="#ff6b4a"/>
+<rect y="250" width="600" height="170" fill="url(#sea)"/>
+<g stroke="#ffd3a1" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M120 272h100"/><path d="M135 292h70"/><path d="M150 310h40"/></g>
+<path d="M0 360 Q150 330 300 360 T600 350 V420 H0z" fill="#f3e6cf"/>
+<g transform="translate(350 60)">
+<rect x="6" y="10" width="170" height="330" rx="26" fill="#000" opacity=".18"/>
+<rect width="170" height="330" rx="26" fill="#10262d"/>
+<rect x="10" y="14" width="150" height="302" rx="18" fill="#fff"/>
+<rect x="10" y="14" width="150" height="40" rx="18" fill="#2f6e3a"/><rect x="10" y="34" width="150" height="20" fill="#2f6e3a"/>
+<rect x="22" y="28" width="70" height="10" rx="3" fill="#fff"/>
+<rect x="22" y="66" width="120" height="14" rx="4" fill="#10262d"/><rect x="22" y="86" width="96" height="14" rx="4" fill="#10262d"/>
+<rect x="22" y="110" width="126" height="6" rx="3" fill="#c9d3d6"/><rect x="22" y="122" width="110" height="6" rx="3" fill="#c9d3d6"/>
+<rect x="22" y="142" width="126" height="30" rx="8" fill="#ff6b4a"/><rect x="48" y="153" width="74" height="8" rx="3" fill="#fff"/>
+<rect x="22" y="184" width="126" height="64" rx="10" fill="#e8f3e2"/><circle cx="50" cy="216" r="14" fill="#7cc456"/><rect x="72" y="204" width="64" height="8" rx="3" fill="#2f6e3a"/><rect x="72" y="220" width="50" height="6" rx="3" fill="#9bb09a"/>
+<g fill="#ffc93c"><circle cx="30" cy="268" r="5"/><circle cx="44" cy="268" r="5"/><circle cx="58" cy="268" r="5"/><circle cx="72" cy="268" r="5"/><circle cx="86" cy="268" r="5"/></g>
+<rect x="22" y="282" width="100" height="6" rx="3" fill="#c9d3d6"/>
+</g>
+</svg></div>
+</div></header>
+
+<section class="band" id="how"><div class="wrap">
+<h2>How it works</h2>
+<p class="lead">No contracts to sign up front and no paying for something you haven't seen.</p>
+<div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band" id="included" style="padding-top:0"><div class="wrap">
+<h2>What every site includes</h2>
+<div class="inc" id="inc"></div>
+</div></section>
+
+<section class="band price" id="pricing"><div class="wrap">
+<h2>Simple pricing</h2>
+<p style="color:#cfe4e8;margin:10px 0 0">Pick the option that fits your budget. Both include everything listed above.</p>
+<div class="plans" id="plans"></div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+<div><h2>Who we help</h2><p class="lead">Local service businesses that get most of their customers by phone and word of mouth.</p><div class="tags" id="who"></div></div>
+<div class="pol" id="policies"><h2>Payments &amp; refunds</h2></div>
+</div></section>
+
+<section class="band" id="contact" style="padding-top:0"><div class="wrap two">
+<div class="contact"><h2>Get your free preview</h2>
+<p class="lead">Tell us your business name and we'll build a preview of your new website, free.</p>
+<p><b>Email:</b> <span id="em">gulfcoastsitesco@gmail.com</span></p>
+<p><b>Based in:</b> Parrish, FL</p>
+<p><b>Serving:</b> Parrish, Ellenton, Palmetto, Bradenton and nearby</p></div>
+<form id="f" novalidate>
+<label>Your name<input id="n" autocomplete="name"></label>
+<label>Business name<input id="b" autocomplete="organization"></label>
+<label>Phone or email<input id="c" autocomplete="email"></label>
+<label>Anything we should know?<textarea id="m" placeholder="What you do, your current website if you have one…"></textarea></label>
+<button class="btn b1" type="submit">Request my free preview</button>
+<div class="ok" id="ok" role="status"></div>
+</form>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<div><b style="color:#fff">Gulf Coast Sites Co.</b> · Parrish, Florida</div>
+<div>Websites for local small businesses</div>
+</div></footer>
+
+<script>{
+const $=id=>document.getElementById(id);
+const steps=[["We build a free preview","We put together a real preview of your new site using your services, hours and reviews."],["You review it","Look it over on your phone. Ask for changes until it feels right."],["You approve and pay","Only once you're happy do you pay the setup fee and choose your plan."],["We launch and maintain it","We put it live, connect your domain and handle hosting and updates."]];
+$('steps').innerHTML=steps.map((s,i)=>`<div class="step"><b>${i+1}</b><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+const inc=[["Mobile-friendly design","Looks right on phones, where most of your customers will find you."],["Click-to-call and text buttons","One tap from your site to your phone."],["Quote request form","Customers send you their details any time of day."],["Your real reviews and hours","Shows off the reputation you've already earned."],["Basic local search setup","Page titles, descriptions and Google Business Profile link so you can be found."],["Hosting, security and updates","We keep it online and make small text and photo changes for you."]];
+$('inc').innerHTML=inc.map(i=>`<div><h3>${i[0]}</h3><p>${i[1]}</p></div>`).join('');
+const plans=[["Standard","$599","one-time setup","+ $49/month for hosting and updates",["Paid after you approve your preview","Cancel the monthly plan any time"]],["No money down","$0","setup","$99/month for hosting and updates",["12-month minimum, then month to month","Same site and features as Standard"]]];
+$('plans').innerHTML=plans.map(p=>`<div class="plan"><h3>${p[0]}</h3><div class="amt">${p[1]} <small>${p[2]}</small></div><div>${p[3]}</div><ul>${p[4].map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+$('who').innerHTML=["Lawn care","Pressure washing","HVAC","Roofing","Pool service","Auto repair","Cleaning","Handyman"].map(t=>`<span>${t}</span>`).join('');
+const pol=[["When you pay","Nothing is charged until you approve your preview. Payments are processed securely by Stripe."],["Refunds","If you're not satisfied before your site goes live, we'll refund your setup fee in full. After launch, setup fees are non-refundable."],["Cancelling","Standard plan: cancel any time and you won't be billed for the next month. No-money-down plan: cancel any time after the first 12 months."]];
+$('policies').innerHTML+=pol.map(p=>`<h3 style="margin-top:18px">${p[0]}</h3><p>${p[1]}</p>`).join('');
+const f=$('f'),ok=$('ok');
+f.addEventListener('submit',e=>{e.preventDefault();if(!$('n').value.trim()||!$('c').value.trim()){ok.textContent='Please add your name and a phone number or email.';ok.classList.add('show');return}
+ok.textContent='Thanks! To make sure your request reaches us, please also email '+$('em').textContent+' with your business name.';ok.classList.add('show');f.reset()});
+}</script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tee's Affordable Lawn Care</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly, hard-working local crew; confident, no fluff
+   IDEA: a freshly striped lawn seen from the curb, like a yard sign come to life
+   PICTURE: layered SVG yard with mower stripes, house, palm, morning sun
+   COLOUR and TYPE: deep turf green field, fresh lime support, sun-yellow accent; Barlow Condensed (truck lettering) + Inter
+   LAYOUT: demo strip, sticky nav, hero (title + call/text + scene), services grid, reviews, area/hours, quote form, footer */
+:root{color-scheme:light dark;--bg:light-dark(#f7faf4,#0d1a11);--ink:light-dark(#13261a,#e8f2ea);--muted:light-dark(#4a5f50,#a9bdae);--turf:#1f5130;--turf2:#163d24;--lime:#9bd36a;--sun:#ffc93c;--card:light-dark(#ffffff,#132519);--line:light-dark(#dde8d8,#24402c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,64px)}h2{font-size:clamp(32px,4vw,44px)}h3{font-size:22px}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.demo{background:var(--sun);color:#2a2100;font-size:13px;text-align:center;padding:7px 12px}
+nav{position:sticky;top:0;z-index:5;background:var(--turf);color:#fff;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:10px max(5vw,16px)}
+.logo{font-family:"Barlow Condensed";font-size:24px;font-weight:700;text-decoration:none}
+.logo span{color:var(--lime)}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px}
+.links a{text-decoration:none;opacity:.9;padding:10px 0}
+.links a:hover{opacity:1;text-decoration:underline}
+.hero{background:var(--turf);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center}
+.hero p{font-size:18px;color:#d8ead9;max-width:34em}
+.stars{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.1);border-radius:999px;padding:6px 14px;font-size:14px;margin-bottom:16px}
+.stars b{color:var(--sun)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.b1{background:var(--sun);color:#2a2100}.b2{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px var(--lime)}
+.phone{font-size:14px;color:#cfe3d0;margin-top:10px}
+.fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%;border-radius:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:28px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.svc svg{width:40px;height:40px;margin-bottom:10px}
+.svc p{margin:6px 0 0;color:var(--muted);font-size:15px}
+.lead{color:var(--muted);max-width:40em;margin-top:10px}
+.rev{background:var(--turf2);color:#fff}
+.rev .grid{margin-top:24px}
+blockquote{margin:0;background:rgba(255,255,255,.06);border-radius:14px;padding:20px;font-size:16px}
+blockquote footer{margin-top:10px;font-size:13px;color:var(--lime)}
+.big{font-family:"Barlow Condensed";font-size:clamp(48px,7vw,72px);color:var(--sun);line-height:1}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px}
+table{border-collapse:collapse;width:100%;margin-top:14px}
+td{padding:9px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right;white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tags span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;gap:14px;max-width:620px}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+input,select,textarea{font:16px Inter,sans-serif;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
+textarea{min-height:96px;resize:vertical}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.ok{display:none;background:#e6f6dc;color:#173b1f;border-radius:12px;padding:16px}
+.ok.show{display:block}
+footer.site{background:var(--turf);color:#cfe3d0;font-size:14px}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between}
+.sun{transform-origin:520px 70px;animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.06)}}
+@media(prefers-reduced-motion:reduce){.sun{animation:none}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.fig{min-height:260px}}
+@media(max-width:600px){.links{display:none}.hero .cta .btn{flex:1}}
+</style>
+</head>
+<body>
+<div class="demo">Free website preview made for Tee's Affordable Lawn Care. Not live yet.</div>
+<nav><a class="logo" href="#top">Tee's <span>Affordable</span> Lawn Care</a>
+<div class="links"><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#area">Service area</a><a href="#quote">Free quote</a></div>
+<a class="btn b1" href="tel:+19417133909" style="min-height:40px;padding:0 16px">Call (941) 713-3909</a></nav>
+
+<header class="band hero" id="top"><div class="wrap" style="display:contents">
+<div>
+<div class="stars"><b>★★★★★</b> 4.9 from 112 Google reviews</div>
+<h1>A yard you're proud of. A crew that shows up.</h1>
+<p>Mowing, edging, hedges, mulch, rock and full landscape makeovers for homes in Parrish and nearby. Same crew, same day, every week.</p>
+<div class="cta"><a class="btn b1" href="#quote">Get a free quote</a><a class="btn b2" href="sms:+19417133909">Text us</a></div>
+<div class="phone">Call or text (941) 713-3909 · Mon–Fri, 7am–6pm</div>
+</div>
+<div class="fig"><svg viewBox="0 0 640 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a freshly mowed, striped front lawn in front of a Florida home">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd0f5"/><stop offset="1" stop-color="#e6f6ff"/></linearGradient>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc456"/><stop offset="1" stop-color="#4f9a37"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9bd36a"/><stop offset="1" stop-color="#62ab44"/></linearGradient>
+</defs>
+<rect width="640" height="420" fill="url(#sky)"/>
+<circle class="sun" cx="520" cy="70" r="38" fill="#ffd95a"/>
+<g fill="#fff" opacity=".85"><ellipse cx="140" cy="70" rx="56" ry="16"/><ellipse cx="180" cy="60" rx="36" ry="16"/></g>
+<rect x="0" y="190" width="640" height="40" fill="#2f6e3a"/>
+<g><rect x="210" y="120" width="240" height="105" fill="#f4ede0"/><polygon points="196,124 330,62 464,124" fill="#c8673f"/><polygon points="196,124 330,62 330,70 206,128" fill="#a9532f"/>
+<rect x="306" y="162" width="46" height="63" fill="#1f5130"/><rect x="236" y="150" width="44" height="36" fill="#cfe9f7" stroke="#fff" stroke-width="4"/><rect x="382" y="150" width="44" height="36" fill="#cfe9f7" stroke="#fff" stroke-width="4"/>
+<rect x="210" y="218" width="240" height="8" fill="#d7cdb9"/></g>
+<g><path d="M110 228 C112 170 118 130 126 96" stroke="#8a6a44" stroke-width="10" fill="none"/>
+<g fill="#2e7d3a"><path d="M126 96 q-50 -10 -74 22 q36 -14 74 -18z"/><path d="M126 96 q40 -30 80 -6 q-44 -6 -80 10z"/><path d="M126 96 q-20 -44 10 -70 q-2 40 -6 72z"/><path d="M126 96 q20 30 50 40 q-40 -6 -54 -36z"/></g></g>
+<g fill="#3d8a3f"><ellipse cx="470" cy="216" rx="34" ry="18"/><ellipse cx="200" cy="218" rx="26" ry="14"/><ellipse cx="560" cy="212" rx="40" ry="22"/></g>
+<g id="stripes"><polygon points="0,228 640,228 640,420 0,420" fill="url(#g1)"/>
+<polygon points="40,228 120,228 40,420 -120,420" fill="url(#g2)"/><polygon points="200,228 280,228 280,420 120,420" fill="url(#g2)"/>
+<polygon points="360,228 440,228 520,420 360,420" fill="url(#g2)"/><polygon points="520,228 600,228 760,420 600,420" fill="url(#g2)"/></g>
+<polygon points="306,226 352,226 380,420 278,420" fill="#e3dccd"/>
+<g transform="translate(450 318)"><rect x="0" y="0" width="70" height="34" rx="8" fill="#ffc93c"/><rect x="8" y="-8" width="40" height="12" rx="4" fill="#2a2a2a"/><path d="M60 0 L92 -52" stroke="#2a2a2a" stroke-width="6" stroke-linecap="round"/><circle cx="14" cy="38" r="10" fill="#222"/><circle cx="58" cy="38" r="10" fill="#222"/><ellipse cx="36" cy="50" rx="44" ry="6" fill="#000" opacity=".15"/></g>
+</svg></div>
+</div></header>
+
+<section class="band" id="services"><div class="wrap">
+<h2>Everything your yard needs, one call</h2>
+<p class="lead">We're more than a mowing crew. Pick one service or set up a weekly plan and stop thinking about the yard.</p>
+<div class="grid" id="svc"></div>
+</div></section>
+
+<section class="band rev" id="reviews"><div class="wrap">
+<div class="two" style="align-items:end"><div><h2>What Parrish neighbors say</h2><p style="color:#cfe3d0;margin:10px 0 0">Excerpts from real Google reviews of Tee's Affordable Lawn Care.</p></div>
+<div style="text-align:right"><div class="big">4.9★</div><div style="color:#cfe3d0">112 Google reviews</div></div></div>
+<div class="grid" id="rv"></div>
+</div></section>
+
+<section class="band" id="area"><div class="wrap two">
+<div><h2>Where we work</h2><p class="lead">Based in Parrish and serving nearby neighborhoods. Not sure if you're in range? Just ask.</p>
+<div class="tags" id="towns"></div></div>
+<div><h2>Hours</h2><table><tbody id="hrs"></tbody></table>
+<p class="lead" style="font-size:14px">We answer when you call or text.</p></div>
+</div></section>
+
+<section class="band" id="quote" style="padding-top:0"><div class="wrap">
+<h2>Get a free quote</h2>
+<p class="lead">Tell us about your yard. We'll get back to you with a price.</p>
+<form id="f" novalidate style="margin-top:20px">
+<div class="row"><label>Name<input id="n" autocomplete="name" required></label><label>Phone<input id="p" type="tel" autocomplete="tel" required></label></div>
+<label>Street or neighborhood<input id="a" autocomplete="street-address" placeholder="e.g. North River Ranch"></label>
+<label>What do you need?<select id="s"></select></label>
+<label>Anything else?<textarea id="m" placeholder="Yard size, gate code, how often you'd like service…"></textarea></label>
+<button class="btn b1" type="submit">Send my request</button>
+<div class="ok" id="ok" role="status"></div>
+</form>
+</div></section>
+
+<footer class="band site"><div class="wrap">
+<div><b style="color:#fff">Tee's Affordable Lawn Care LLC</b><br>Parrish, FL 34219 · (941) 713-3909</div>
+<div>Website preview</div>
+</div></footer>
+
+<script>{
+const ic={mow:'<path d="M6 26h22v8H6z" fill="#ffc93c"/><path d="M26 26l8-14" stroke="currentColor" stroke-width="3"/><circle cx="10" cy="36" r="3"/><circle cx="24" cy="36" r="3"/>',leaf:'<path d="M8 34C8 16 20 8 34 6c0 16-8 28-26 28z" fill="#9bd36a"/><path d="M8 34L26 16" stroke="#1f5130" stroke-width="2.5"/>',tree:'<circle cx="20" cy="16" r="12" fill="#3d8a3f"/><rect x="18" y="24" width="4" height="12" fill="#8a6a44"/>',rock:'<ellipse cx="14" cy="30" rx="10" ry="6" fill="#b8b2a5"/><ellipse cx="28" cy="31" rx="8" ry="5" fill="#d6d0c3"/><ellipse cx="22" cy="24" rx="7" ry="5" fill="#9c968a"/>',broom:'<path d="M28 4L18 22" stroke="#8a6a44" stroke-width="3"/><path d="M12 20l12 6-6 12-12-6z" fill="#ffc93c"/>',plan:'<rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 20l6 6 12-12" stroke="#4f9a37" stroke-width="3.5" fill="none"/>'};
+const svcs=[["mow","Mowing & edging","Clean cuts, crisp edges and blown-off walks every visit."],["leaf","Hedge & bush trimming","Shaped shrubs and hedges that keep the house looking sharp."],["tree","Small tree trimming","Low limbs and palms cleaned up and hauled away."],["rock","Rock & mulch installs","Fresh beds in rock or mulch that hold up to Florida rain."],["broom","Yard cleanups","Overgrown or neglected yards brought back in a day."],["plan","Landscape redesign","New plants and layouts for a front yard that stands out."]];
+document.getElementById('svc').innerHTML=svcs.map(s=>`<div class="svc"><svg viewBox="0 0 40 40" aria-hidden="true" fill="currentColor">${ic[s[0]]}</svg><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+const rv=[["Weeds, bushes and trees were getting out of hand… knocked it out super quick.","Google review"],["Always showing up on time and leaving the yard spotless.","Google review"],["Our curb appeal has improved significantly since we started using their services.","Google review"]];
+document.getElementById('rv').innerHTML=rv.map(r=>`<blockquote>“${r[0]}”<footer>★★★★★ · ${r[1]}</footer></blockquote>`).join('');
+document.getElementById('towns').innerHTML=["Parrish","Ellenton","Palmetto"].map(t=>`<span>${t}</span>`).join('');
+const hrs=[["Monday – Friday","7:00 am – 6:00 pm"],["Saturday","Closed"],["Sunday","Closed"]];
+document.getElementById('hrs').innerHTML=hrs.map(h=>`<tr><td>${h[0]}</td><td>${h[1]}</td></tr>`).join('');
+document.getElementById('s').innerHTML=["Weekly mowing plan","One-time mow & edge","Hedge / bush trimming","Yard cleanup","Rock or mulch install","Landscape redesign","Not sure, need advice"].map(o=>`<option>${o}</option>`).join('');
+const f=document.getElementById('f'),ok=document.getElementById('ok');
+f.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('n'),p=document.getElementById('p');
+if(!n.value.trim()||!p.value.trim()){ok.textContent='Please add your name and phone so we can reach you.';ok.classList.add('show');return}
+ok.textContent=`Thanks, ${n.value.trim().split(' ')[0]}! On the live site this request goes straight to Tee's phone and email. (Preview only: nothing was sent.)`;ok.classList.add('show');f.reset()});
+}</script>
+</body>
+</html>
